@@ -51,7 +51,7 @@ defmodule PlugDeviseSession.Mixfile do
       {:ex_doc, "~> 0.19", only: :dev, runtime: false},
       {:ex_marshal, "~> 0.0.8"},
       {:junit_formatter, "~> 3.3", only: [:test]},
-      {:plug, "~> 1.3.2 or ~> 1.4"},
+      {:plug, ">= 1.20.4 and < 2.0.0"},
       {:plug_rails_cookie_session_store, "~> 2.0"}
     ]
   end
